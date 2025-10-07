@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".calculator"
+    android:background="@color/cardview_dark_background"
+    >
+            <LinearLayout
+                android:id="@+id/layout2"
+                android:layout_width="match_parent"
+                android:layout_height="200sp"
+                android:orientation="vertical"
+                tools:ignore="UselessParent"
+                android:layout_marginTop="20sp"
+                android:layout_marginStart="30sp"
+                android:layout_marginEnd="30sp"
+                android:background="#FF009688">
+                <TextView
+                    android:id="@+id/input"
+                    android:layout_width="match_parent"
+                    android:layout_height="60sp"
+                    android:layout_marginStart="30sp"
+                    android:layout_marginEnd="10sp"
+                    android:textColor="@color/white"
+                    android:layout_marginBottom="20sp"
+                    android:layout_marginTop="20sp"
+                    android:textSize="30sp"
+                    />
+                <TextView
+                    android:id="@+id/output"
+                    android:layout_width="match_parent"
+                    android:layout_height="60sp"
+                    android:layout_marginStart="30sp"
+                    android:layout_marginEnd="10sp"
+                    android:textColor="@color/white"
+                    android:textSize="30sp"
+                    android:textAlignment="textEnd"
+                    />
+            </LinearLayout>
+    <LinearLayout
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="match_parent"
+        android:layout_height="70sp"
+        android:layout_marginTop="30sp"
+        android:layout_marginEnd="20sp"
+        android:orientation="horizontal"
+        android:layout_marginStart="30sp">
+        <Button
+            android:id="@+id/ac"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="50sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF00FF7F"
+            android:text="@string/ac"
+            android:textColor="@color/white"
+            android:textSize="15sp" />
+        <Button
+            android:id="@+id/delete"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF00FF7F"
+            android:text="@string/del"
+            android:textColor="@color/white"
+            android:textSize="15sp" />
+        <Button
+            android:id="@+id/modulus"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="%"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+        <Button
+            android:id="@+id/divide"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="÷"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="match_parent"
+        android:layout_height="70sp"
+        android:layout_marginTop="30sp"
+        android:layout_marginEnd="20sp"
+        android:orientation="horizontal"
+        android:layout_marginStart="30sp">
+        <Button
+            android:id="@+id/seven"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="@string/_7"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+        <Button
+            android:id="@+id/eight"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="@string/_8"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+        <Button
+            android:id="@+id/nine"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="@string/_9"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+        <Button
+            android:id="@+id/multiply"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="×"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+
+    </LinearLayout>
+    <LinearLayout
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="match_parent"
+        android:layout_height="70sp"
+        android:layout_marginTop="30sp"
+        android:layout_marginEnd="20sp"
+        android:orientation="horizontal"
+        android:layout_marginStart="30sp">
+
+        <Button
+            android:id="@+id/four"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="@string/_4"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+        <Button
+            android:id="@+id/five"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="@string/_5"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+        <Button
+            android:id="@+id/six"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="@string/_6"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+        <Button
+            android:id="@+id/subtract"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="@string/subtract"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+
+</LinearLayout>
+<LinearLayout
+style="?android:attr/buttonBarStyle"
+android:layout_width="match_parent"
+android:layout_height="70sp"
+android:layout_marginTop="30sp"
+android:layout_marginEnd="20sp"
+android:orientation="horizontal"
+    android:layout_marginStart="30sp">
+    <Button
+        android:id="@+id/one"
+        style="?android:attr/buttonBarButtonStyle"
+        android:layout_width="60sp"
+        android:layout_height="50sp"
+        android:layout_marginStart="20sp"
+        android:layout_marginTop="15sp"
+        android:backgroundTint="#FF696969"
+        android:text="@string/_1"
+        android:textColor="@color/white"
+        android:textSize="25sp" />
+    <Button
+        android:id="@+id/two"
+        style="?android:attr/buttonBarButtonStyle"
+        android:layout_width="60sp"
+        android:layout_height="50sp"
+        android:layout_marginStart="20sp"
+        android:layout_marginTop="15sp"
+        android:backgroundTint="#FF696969"
+        android:text="@string/_2"
+        android:textColor="@color/white"
+        android:textSize="25sp" />
+
+    <Button
+        android:id="@+id/three"
+        style="?android:attr/buttonBarButtonStyle"
+        android:layout_width="60sp"
+        android:layout_height="50sp"
+        android:layout_marginStart="20sp"
+        android:layout_marginTop="15sp"
+        android:backgroundTint="#FF696969"
+        android:text="@string/_3"
+        android:textColor="@color/white"
+        android:textSize="25sp" />
+
+<Button
+    android:id="@+id/add"
+    style="?android:attr/buttonBarButtonStyle"
+    android:layout_width="60sp"
+    android:layout_height="50sp"
+    android:layout_marginStart="20sp"
+    android:layout_marginTop="15sp"
+    android:backgroundTint="#FF696969"
+    android:text="@string/add"
+    android:textColor="@color/white"
+    android:textSize="25sp" />
+
+</LinearLayout>
+    <LinearLayout
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="match_parent"
+        android:layout_height="70sp"
+        android:layout_marginTop="30sp"
+        android:layout_marginEnd="20sp"
+        android:orientation="horizontal"
+        android:layout_marginStart="30sp">
+        <Button
+            android:id="@+id/ans"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="@string/ans"
+            android:textColor="@color/white"
+            android:textSize="17sp" />
+        <Button
+            android:id="@+id/zero"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="@string/_0"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+        <Button
+            android:id="@+id/dot"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="@string/dot"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+        <Button
+            android:id="@+id/equal"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="60sp"
+            android:layout_height="50sp"
+            android:layout_marginStart="20sp"
+            android:layout_marginTop="15sp"
+            android:backgroundTint="#FF696969"
+            android:text="@string/equal"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+    </LinearLayout>
+
+    </LinearLayout>
